@@ -1,16 +1,23 @@
-## Hi there 👋
+# Jean Henrique Soares
 
-<!--
-**jean-hsoares/jean-hsoares** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Assistente Administrativo | Auxiliar de Estoque | Back Office | Estudante de TI no SENAC Catanduva
 
-Here are some ideas to get you started:
+Catanduva-SP · LinkedIn: https://www.linkedin.com/in/jean-s0ares/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre
+
+Estudante de Ensino Médio Técnico em TI no SENAC Catanduva (jan/2026 a set/2027). Trabalho com rotinas administrativas, estoque e back office e estudo desenvolvimento web.
+
+## Projeto em destaque
+
+- biblioteca-crud — CRUD de autores e livros com Node.js, Express, EJS e PostgreSQL.
+
+## Estudos e cursos
+
+- Lógica de Programação e IA — SENAC (2025)
+- Cisco Digital Safety (2026)
+- AutoCAD e Web Design
+
+## Também
+
+Dono do JS Studio 3D, de action figures em resina.
